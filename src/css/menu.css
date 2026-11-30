@@ -6,6 +6,11 @@
     --vermelho: #D2120F;
 }
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 143px;
+}
+
 /* INÍCIO */
 
 h2 {
@@ -31,10 +36,15 @@ h2 {
     border-top: solid 0.5px black;
     border-bottom: solid 0.5px black;
     padding: 8px 20px;
+    background-color: white;
     display: flex;
     flex-wrap: wrap;
     row-gap: 8px;
     column-gap: 8px;
+    position: sticky;
+    top: 97px;
+    z-index: 1000;
+    background-color: white;
 }
 
 #menu-nav a {
@@ -47,10 +57,13 @@ h2 {
     border-radius: 100px;
     font-weight: 500;
     font-size: 14px;
+    transition: transform 0.2s, background-color 0.2s;
 }
 
 #menu-nav a:hover {
-    color: var(--vermelho);
+    transform: scale(1.05);
+    background-color: var(--amarelo);
+    border-color: var(--amarelo);
 }
 
 #menu-nav img {
