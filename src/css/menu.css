@@ -8,7 +8,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 143px;
+    scroll-padding-top: 230px;
 }
 
 /* INÍCIO */
@@ -69,4 +69,39 @@ h2 {
 #menu-nav img {
     margin-right: 5px;
     height: 17px;
+}
+
+/* SEÇÕES DOS PRODUTOS */
+
+main {
+    padding: 48px 20px;
+}
+
+section {
+    display: grid;
+    gap: 40px;
+}
+
+h3, h4 {
+    text-align: center;
+    font-weight: 600;
+}
+
+article {
+    display: grid;
+    gap: 30px;
+}
+
+.lanches {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(153px, 153px));
+    gap: 15px;
+}
+
+/* CARDS DOS LANCHES */
+
+.lanche {
+    width: 100%;
+    min-height: 300px;
+    box-shadow: 0px 0px 3px #00000040;
 }
