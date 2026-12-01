@@ -49,67 +49,797 @@
                         
                         <div class="texto-card">
                             <h5> Carne de Sol</h5>
-                            <h5 class="preco-pizza">R$ 45,00</h5>
-                            <p>Molho de tomate, queijo mussarela, carne de sol, cebola e azeitonas pretas.</p>
-                            <div class="button-adiconar-remover">
-                                <button class="button-adiconar">Adicionar ao carrinho</button>
-
+                            <h5 class="preco-pizza"> R$ 45,00 </h5>
+                            <p class="descricao"> Molho de tomate, queijo mussarela, carne de sol, cebola e azeitonas pretas. </p>
+            
+                            <div class="button-adicionar-remover">
+                                <span id="quantidade"> 0 </span>
+                                <div class="buttons-actions">
+                                    <button class="adicionar" id="adicionar_pizza_carnedesol"> Adicionar ao carrinho </button>
+                                    <button class="remover" id="remover_pizza_carnedesol"> Remover do carrinho </button>
+                                </div>
                             </div>
-
                         </div>
+                    </div>
+
+                    <div class="lanche">
+                        <img src="../../assets/imgs/menu/pizza_calabresa.png" alt="Pizza Calabresa" class="img-card">
                         
-
+                        <div class="texto-card">
+                            <h5> Calabresa</h5>
+                            <h5 class="preco-pizza"> R$ 45,00 </h5>
+                            <p class="descricao"> Molho de tomate, queijo mussarela, calabresa, cebola e azeitonas pretas. </p>
+            
+                            <div class="button-adicionar-remover">
+                                <span id="quantidade"> 0 </span>
+                                <div class="buttons-actions">
+                                    <button class="adicionar" id="adicionar_pizza_calabresa"> Adicionar ao carrinho </button>
+                                    <button class="remover" id="remover_pizza_calabresa"> Remover do carrinho </button>
+                                </div>
+                            </div>
+                        </div>
                     </div>
 
                     <div class="lanche">
-
+                        <img src="../../assets/imgs/menu/pizza_camarao.png" alt="Pizza Camarão" class="img-card">
+                        
+                        <div class="texto-card">
+                            <h5> Camarão</h5>
+                            <h5 class="preco-pizza"> R$ 35,00 </h5>
+                            <p class="descricao"> Molho de tomate, queijo mussarela, camarão, cebola e azeitonas pretas. </p>
+            
+                            <div class="button-adicionar-remover">
+                                <span id="quantidade"> 0 </span>
+                                <div class="buttons-actions">
+                                    <button class="adicionar" id="adicionar_pizza_camarao"> Adicionar ao carrinho </button>
+                                    <button class="remover" id="remover_pizza_camarao"> Remover do carrinho </button>
+                                </div>
+                            </div>
+                        </div>
                     </div>
 
                     <div class="lanche">
-
+                      <img src="../../assets/imgs/menu/pizza_frango.png" alt="Pizza Frango" class="img-card">
+                        
+                        <div class="texto-card">
+                            <h5> Frango</h5>
+                            <h5 class="preco-pizza"> R$ 35,00 </h5>
+                            <p class="descricao"> Molho de tomate, queijo mussarela, frango, cebola e azeitonas pretas. </p>
+            
+                            <div class="button-adicionar-remover">
+                                <span id="quantidade"> 0 </span>
+                                <div class="buttons-actions">
+                                    <button class="adicionar" id="adicionar_pizza_frango"> Adicionar ao carrinho </button>
+                                    <button class="remover" id="remover_pizza_frango"> Remover do carrinho </button>
+                                </div>
+                            </div>
+                        </div>
                     </div>
 
                     <div class="lanche">
+                            <img src="../../assets/imgs/menu/pizza_presunto.png" alt="Pizza Presunto" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Presunto</h5>
+                                <h5 class="preco-pizza"> R$ 30,00 </h5>
+                                <p class="descricao"> Molho de tomate, queijo mussarela, presunto, cebola e azeitonas pretas. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_pizza_presunto"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_pizza_presunto"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
 
-                    </div>
-
-                    <div class="lanche">
-
-                    </div>
-
-                    <div class="lanche">
-
-                    </div>
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/pizza_marguerita.png" alt="Pizza Marguerita" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Marguerita</h5>
+                                <h5 class="preco-pizza"> R$ 30,00 </h5>
+                                <p class="descricao"> Molho de tomate, queijo mussarela, tomate, manjericão e azeitonas pretas. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_pizza_marguerita"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_pizza_marguerita"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                 </div>
             </article>
 
             <article>
-                <h4>Doces</h4>
+                    <h4>Doces</h4>
+                    <div class="lanches">
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/pizza_brigadeiro.png" alt="Pizza Brigadeiro" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Brigadeiro</h5>
+                                <h5 class="preco-pizza"> R$ 25,00 </h5>
+                                <p class="descricao"> Chocolate ao leite, brigadeiro cremoso e cobertura granulada. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_pizza_brigadeiro"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_pizza_brigadeiro"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
 
-                <div class="lanches">
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/pizza_sensacao.png" alt="Pizza Sensação" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Sensação</h5>
+                                <h5 class="preco-pizza"> R$ 25,00 </h5>
+                                <p class="descricao"> Chocolate ao leite, morangos frescos e leite condensado. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_pizza_sensacao"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_pizza_sensacao"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
 
-                </div>
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/pizza_banana_canela.png" alt="Pizza Banana e Canela" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Banana e Canela</h5>
+                                <h5 class="preco-pizza"> R$ 25,00 </h5>
+                                <p class="descricao"> Banana, açúcar, canela e leite condensado. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_pizza_banana_canela"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_pizza_banana_canela"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/pizza_romeu_julieta.png" alt="Pizza Romeu e Julieta" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Romeu e Julieta</h5>
+                                <h5 class="preco-pizza"> R$ 25,00 </h5>
+                                <p class="descricao"> Mussarela, goiabada cremosa e pedaços de goiaba. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_pizza_romeu_julieta"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_pizza_romeu_julieta"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/pizza_prestigio.png" alt="Pizza Prestígio" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Prestígio</h5>
+                                <h5 class="preco-pizza"> R$ 25,00 </h5>
+                                <p class="descricao"> Chocolate ao leite, coco ralado e leite condensado. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_pizza_prestigio"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_pizza_prestigio"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/pizza_doce_de_leite.png" alt="Pizza Doce de Leite" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Doce de Leite</h5>
+                                <h5 class="preco-pizza"> R$ 25,00 </h5>
+                                <p class="descricao"> Doce de leite cremoso, banana e canela. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_pizza_doce_de_leite"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_pizza_doce_de_leite"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
             </article>
         </section>
 
         <section id="secao-burguer">
+        
+            <article>
+                <h4> Hambúrgueres </h4>
 
+                <div class="lanches">
+                    <div class="lanche">
+                            <img src="../../assets/imgs/menu/burguer_classico.png" alt="Hambúrguer Clássico" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Clássico </h5>
+                                <h5 class="preco-pizza"> R$ 24,00 </h5>
+                                <p class="descricao"> Pão artesanal, carne bovina 150g, queijo cheddar, alface, tomate e maionese. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_burguer_classico"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_burguer_classico"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/burguer_bacon.png" alt="Hambúrguer Bacon" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Bacon </h5>
+                                <h5 class="preco-pizza"> R$ 29,00 </h5>
+                                <p class="descricao"> Pão artesanal, carne bovina 150g, queijo cheddar, bacon crocante e maionese. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_burguer_bacon"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_burguer_bacon"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/burguer_barbecue.png" alt="Hambúrguer Barbecue" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Barbecue </h5>
+                                <h5 class="preco-pizza"> R$ 32,00 </h5>
+                                <p class="descricao"> Pão artesanal, carne bovina 180g, queijo cheddar, onion ring e molho barbecue da casa. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_burguer_barbecue"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_burguer_barbecue"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/burguer_picante.png" alt="Hambúrguer Picante" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Picante </h5>
+                                <h5 class="preco-pizza"> R$ 28,00 </h5>
+                                <p class="descricao"> Pão artesanal, carne bovina 150g, queijo cheddar, jalapeño e maionese picante. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_burguer_picante"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_burguer_picante"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/burguer_frango.png" alt="Hambúrguer Frango" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Frango </h5>
+                                <h5 class="preco-pizza"> R$ 24,00 </h5>
+                                <p class="descricao"> Pão artesanal, frango crocante, queijo mussarela, alface e maionese. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_burguer_frango"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_burguer_frango"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/burguer_veggie.png" alt="Hambúrguer Veggie" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Veggie </h5>
+                                <h5 class="preco-pizza"> R$ 27,00 </h5>
+                                <p class="descricao"> Pão artesanal, burguer de grão-de-bico 150g, rúcula, tomate e molho vegano. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_burguer_veggie"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_burguer_veggie"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            </article>
         </section>
 
         <section id="secao-pastel">
+            
+            <article>
+                <h4> Pastéis </h4>
 
+                <div class="lanches">
+                    <div class="lanche">
+                            <img src="../../assets/imgs/menu/pastel_carne.png" alt="Pastel de Carne" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Carne </h5>
+                                <h5 class="preco-pizza"> R$ 10,00 </h5>
+                                <p class="descricao"> Massa crocante, carne moída acebolada, azeitona e temperos. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_pastel_classico"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_pastel_classico"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/pastel_queijo.png" alt="Pastel de Queijo" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Queijo </h5>
+                                <h5 class="preco-pizza"> R$ 09,00 </h5>
+                                <p class="descricao"> Massa crocante recheio generoso de queijo mussarela. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_pastel_queijo"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_pastel_queijo"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/pastel_frango.png" alt="Pastel Frango" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Frango </h5>
+                                <h5 class="preco-pizza"> R$ 12,00 </h5>
+                                <p class="descricao"> Massa crocante, frango desfiado temperado, requeijão cremoso, azeitona e temperos. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_pastel_frango"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_pastel_frango"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/pastel_calabresa.png" alt="Pastel Calabresa" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Calabresa </h5>
+                                <h5 class="preco-pizza"> R$ 11,00 </h5>
+                                <p class="descricao"> Massa crocante, calabresa acebolada e queijo mussarela. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_pastel_calabresa"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_pastel_calabresa"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/pastel_palmito.png" alt="Pastel Palmito" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Palmito </h5>
+                                <h5 class="preco-pizza"> R$ 12,00 </h5>
+                                <p class="descricao"> Massa crocante, palmito, tomate, cebola e temperos. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_pastel_palmito"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_pastel_palmito"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/pastel_pizza.png" alt="Pastel Pizza" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Pizza </h5>
+                                <h5 class="preco-pizza"> R$11,00 </h5>
+                                <p class="descricao"> Massa crocante, presunto, queijo mussarela e orégano. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_pastel_pizza"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_pastel_pizza"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            </article>
         </section>
 
         <section id="secao-shake">
 
+            <article>
+                <h4> Milk-shakes </h4>
+
+                <div class="lanches">
+                    <div class="lanche">
+                            <img src="../../assets/imgs/menu/milkshake_morango.png" alt="Milk Shake de Morango" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Morango </h5>
+                                <h5 class="preco-pizza"> R$ 18,00 </h5>
+                                <p class="descricao"> Milk-shake 400ml: Leite, sorvete, calda de morango e morango. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_shake_morango"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_shake_morango"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/milkshake_chocolate.png" alt="Milk Shake de Chocolate" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Chocolate </h5>
+                                <h5 class="preco-pizza"> R$ 20,00 </h5>
+                                <p class="descricao"> Milk-shake 400ml: Leite, sorvete e calda de chocolate. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_shake_chocolate"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_shake_chocolate"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/milkshake_baunilha.png" alt="Milk Shake de Baunilha" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Baunilha </h5>
+                                <h5 class="preco-pizza"> R$ 18,00 </h5>
+                                <p class="descricao"> Milk-shake 400ml: Leite, sorvete de baunilha e chantilly. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_shake_baunilha"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_shake_baunilha"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/milkshake_oreo.png" alt="Milk Shake de Oreo" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Oreo </h5>
+                                <h5 class="preco-pizza"> R$ 22,00 </h5>
+                                <p class="descricao"> Milk-shake 400ml: Leite, sorvete de creme e calda de Oreo. </p>
+
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_shake_oreo"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_shake_oreo"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/milkshake_caramelo.png" alt="Milk Shake de Caramelo" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Caramelo </h5>
+                                <h5 class="preco-pizza"> R$ 20,00 </h5>
+                                <p class="descricao"> Milk-shake 400ml: Leite, sorvete de creme, calda e pedaços de caramelo. </p>
+
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_shake_caramelo"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_shake_caramelo"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/milkshake_paçoca.png" alt="Milk Shake de Paçoca" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Paçoca </h5>
+                                <h5 class="preco-pizza"> R$22,00 </h5>
+                                <p class="descricao"> Milk-shake 400ml: Leite, sorvete de creme, calda e pedaços de paçoca. </p>
+
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_shake_pacoca"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_shake_pacoca"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            </article>
         </section>
 
         <section id="secao-bebidas">
 
+            <article>
+                <h4> Bebidas diversas </h4>
+
+                <div class="lanches">
+                    <div class="lanche">
+                            <img src="../../assets/imgs/menu/agua_mineral.png" alt="Água Mineral" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Água Mineral </h5>
+                                <h5 class="preco-pizza"> R$ 3,50 </h5>
+                                <p class="descricao"> Água mineral 500ml Crystal sem gás. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_agua_mineral"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_agua_mineral"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/coca_cola.png" alt="Coca-Cola" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Coca-Cola </h5>
+                                <h5 class="preco-pizza"> R$ 6,00 </h5>
+                                <p class="descricao"> Refrigerante 350ml Coca-Cola. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_coca_cola"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_coca_cola"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/guarana.png" alt="Guaraná" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Guaraná </h5>
+                                <h5 class="preco-pizza"> R$ 5,00 </h5>
+                                <p class="descricao"> Refrigerante 350ml Guaraná. </p>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_guarana"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_guarana"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/fanta_laranja.png" alt="Fanta Laranja" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Fanta Laranja </h5>
+                                <h5 class="preco-pizza"> R$ 5,00 </h5>
+                                <p class="descricao"> Refrigerante 350ml Fanta Laranja. </p>
+
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_fanta_laranja"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_fanta_laranja"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/fanta_uva.png" alt="Fanta Uva" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Fanta Uva </h5>
+                                <h5 class="preco-pizza"> R$ 5,00 </h5>
+                                <p class="descricao"> Refrigerante 350ml Fanta Uva. </p>
+
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_fanta_uva"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_fanta_uva"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/pepsi.png" alt="Pepsi" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Pepsi </h5>
+                                <h5 class="preco-pizza"> R$ 5,50 </h5>
+                                <p class="descricao"> Refrigerante 350ml Pepsi. </p>
+
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_pepsi"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_pepsi"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            </article>
         </section>
 
         <section id="secao-combos">
+            <article>
+                <h4> Combos MixBite </h4>
 
+                <div class="lanches">
+                    <div class="lanche">
+                            <img src="../../assets/imgs/menu/combo_1.png" alt="Combo 1" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Hambúrguer Clássico + Milk-shake de Morango </h5>
+
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_combo_1"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_combo_1"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/combo_2.png" alt="Combo 2" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Hambúrguer Clássico + Milk-shake de Baunilha </h5>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_combo_2"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_combo_2"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/combo_3.png" alt="Combo 3" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Pizza de Calabresa + Milk-shake de Chocolate </h5>
+                
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_combo_3"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_combo_3"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/combo_4.png" alt="Combo 4" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Pizza de Chocolate + Burguer de Bacon + Coca gelada </h5>
+
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_combo_4"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_combo_4"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/combo_5.png" alt="Combo 5" class="img-card">
+                            
+                            <div class="texto-card">
+                                <h5> Pastel de Carne + Pepsi gelada </h5>
+
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_combo_5"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_combo_5"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lanche">
+                            <img src="../../assets/imgs/menu/combo_6.png" alt="Combo 6" class="img-card">
+
+                            <div class="texto-card">
+                                <h5> Pastel de Frango + Milshake de Morango </h5>
+
+                                <div class="button-adicionar-remover">
+                                    <span id="quantidade"> 0 </span>
+                                    <div class="buttons-actions">
+                                        <button class="adicionar" id="adicionar_combo_6"> Adicionar ao carrinho </button>
+                                        <button class="remover" id="remover_combo_6"> Remover do carrinho </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            </article>
         </section>
     </main>
     
