@@ -3,7 +3,7 @@
 /// Função para adicionar produto
 
 function adicionar_produto(dicionario, adicionador, removedor, quantidade) {
-    if (dicionario.quantidade < 99) {
+    if (dicionario.quantidade < 9) {
         dicionario.quantidade += 1;
     };
 
@@ -12,8 +12,8 @@ function adicionar_produto(dicionario, adicionador, removedor, quantidade) {
         removedor.style.borderColor = 'var(--vermelho)';
     }
 
-    if (dicionario.quantidade === 99) {
-        adicionador.style.backgroundColor = '#00000040';
+    if (dicionario.quantidade === 9) {
+        adicionador.style.backgroundColor = 'gray';
     }
 
     quantidade.textContent = pizza_carnedesol.quantidade;
@@ -26,13 +26,13 @@ function remover_produto(dicionario, removedor, adicionador, quantidade) {
         dicionario.quantidade -= 1;
     };
 
-    if (dicionario.quantidade < 99) {
+    if (dicionario.quantidade < 9) {
         adicionador.style.backgroundColor = 'var(--vermelho)'
     }
 
     if (dicionario.quantidade === 0) {
-        removedor.style.borderColor = '#00000040';
-        removedor.style.color = '#00000040';
+        removedor.style.borderColor = 'gray';
+        removedor.style.color = 'gray';
     }
 
     quantidade.textContent = pizza_carnedesol.quantidade;

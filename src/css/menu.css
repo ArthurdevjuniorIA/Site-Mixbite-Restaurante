@@ -97,8 +97,8 @@ article {
 .lanches {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(153px, 153px));
-    padding: 8px;
-    gap: 40px;
+    gap: 15px;
+    justify-content: center;
 }
 
 /* CARDS DOS LANCHES */
@@ -129,9 +129,14 @@ article {
     font-weight: 600;
 }
 
-.preco-pizza {
+.nome-preco {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.preco-lanche {
     text-align: right;
-    transform: translateY(-16.5px);
     font-weight: 400;
 }
 
@@ -139,7 +144,19 @@ article {
     align-items: flex-end;
     display: flex;
     align-items: center;
-    gap: 8px;
+    justify-content: space-between;
+}
+
+.button-adicionar-remover span {
+    font-size: 10px;
+    text-align: center;
+    align-self: flex-start;
+    border-radius: 6px;
+    margin-top: 2px;
+    padding: 2px;
+    text-align: center;
+    box-shadow: 0px 0px 3px #00000040;
+
 }
 
 .buttons-actions {
@@ -155,7 +172,7 @@ article {
     border-radius: 8px;
     font-size: 12px;
     cursor: pointer;
-    width: 127px;
+    padding: 4px;
     height: 20px;
     text-align: center;
     display: flex; 
@@ -167,20 +184,10 @@ article {
     font-weight: 400;
     font-size: 12px;
     text-align:left;
-    margin: 0px 0px 0px 4px;
-    margin-bottom: 10px;
 }
 
 .remover {
     background-color: transparent;
     border: 1px solid gray;
     color: gray;
-}
-
-#quantidade {
-    border: 1px solid gray;
-    border-radius: 6px;
-    width: 17px;
-    text-align: center;
-    box-shadow: 0px 0px 3px #00000040;
 }
