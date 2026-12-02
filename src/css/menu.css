@@ -121,7 +121,9 @@ article {
 
 .texto-card {
     padding: 8px;
-    display: grid;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     gap: 6px;
 }
 
