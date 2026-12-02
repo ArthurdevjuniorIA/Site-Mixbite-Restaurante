@@ -16,7 +16,7 @@ function adicionar_produto(dicionario, adicionador, removedor, quantidade) {
         adicionador.style.backgroundColor = 'gray';
     }
 
-    quantidade.textContent = pizza_carnedesol.quantidade;
+    quantidade.textContent = dicionario.quantidade;
 }
 
 /// Função para remover produto
@@ -35,12 +35,11 @@ function remover_produto(dicionario, removedor, adicionador, quantidade) {
         removedor.style.color = 'gray';
     }
 
-    quantidade.textContent = pizza_carnedesol.quantidade;
+    quantidade.textContent = dicionario.quantidade;
 }
 
-// Produto Pizza de Carne de Sol
-
-let pizza_carnedesol = {
+/// Pizza de Carne de Sol
+pizza_carnedesol = {
     quantidade: 0,
     produto: 'Pizza de Carne de Sol',
     preco: 45.00
@@ -49,10 +48,15 @@ const quant_pizza_carnedesol = document.getElementById('quant_pizza_carnedesol')
 
 const adicionar_pizza_carnedesol = document.getElementById('adicionar_pizza_carnedesol')
 adicionar_pizza_carnedesol.addEventListener('click', () => {
-    adicionar_produto(pizza_carnedesol, adicionar_pizza_carnedesol, remover_pizza_carnedesol, quant_pizza_carnedesol);
+    adicionar_produto(produtos[0], adicionar_pizza_carnedesol, remover_pizza_carnedesol, quant_pizza_carnedesol);
 });
 
 const remover_pizza_carnedesol = document.getElementById('remover_pizza_carnedesol')
 remover_pizza_carnedesol.addEventListener('click', () => {
-    remover_produto(pizza_carnedesol, remover_pizza_carnedesol, adicionar_pizza_carnedesol, quant_pizza_carnedesol);
+    remover_produto(produtos[0], remover_pizza_carnedesol, adicionar_pizza_carnedesol, quant_pizza_carnedesol);
 });
+
+/// Lista de produtos (após adicionar novos produtos, adicionar na lista abaixo)
+const produtos = [
+    pizza_carnedesol,
+];
