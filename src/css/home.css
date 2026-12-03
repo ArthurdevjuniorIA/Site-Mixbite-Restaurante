@@ -121,6 +121,14 @@
 
 /* SEÇÃO DAS AVALIAÇÕES */
 
+.avaliacao {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.avaliacao:active {
+    transform: scale(0.98);
+}
+
 #container-avaliacoes {
     background-color: var(--amarelo);
     color: black;
@@ -222,4 +230,58 @@
     margin: 15px;
     border: 2px solid var(--verde);
     border-radius: 8px;
+}
+
+/** EFEITOS e HOVER **/
+
+@keyframes subir {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes flutuar {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-6px); }
+}
+
+.main-content > * {
+    animation: subir 0.7s ease both;
+}
+
+/* cada item entra um pouquinho depois do anterior */
+.main-content > :nth-child(2) { animation-delay: 0.15s; }
+.main-content > :nth-child(3) { animation-delay: 0.3s; }
+.main-content > :nth-child(4) { animation-delay: 0.45s; }
+
+/* a logo sobe e depois fica flutuando de leve */
+.main-content > img {
+    animation: subir 0.7s ease both,
+               flutuar 4s ease-in-out 0.9s infinite;
+}
+
+
+.nav-menu a.bump {
+    animation: pulo 0.5s ease;
+}
+
+@media (hover: hover) {
+
+    .avaliacao:hover {
+        transform: translateY(-3px);
+        box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.25);
+    }
+
+    .vernomaps:hover {
+        transform: scale(1.06);
+        filter: brightness(1.15);
+    }
+
+    .adicionar:hover,
+    .remover:hover {
+        filter: brightness(1.15);
+    }
+
+    .indicadores-loop .button:hover {
+        transform: scale(1.3);
+    }
 }

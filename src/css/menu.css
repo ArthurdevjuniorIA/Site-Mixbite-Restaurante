@@ -193,3 +193,33 @@ article {
     border: 1px solid gray;
     color: gray;
 }
+
+/* EFEITOS */
+
+.lanche:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.adicionar,
+.remover {
+    transition: transform 0.15s ease, filter 0.2s ease;
+}
+
+.adicionar:hover {
+    transform: translateY(-1px);
+}
+
+.adicionar:active,
+.remover:active {
+    transform: scale(0.94);
+}
+
+#menu-nav a:active {
+    transform: scale(0.95);
+}
+
+.nav-menu a:active {
+    transform: scale(0.9);
+}
