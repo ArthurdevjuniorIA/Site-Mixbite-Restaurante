@@ -83,11 +83,13 @@ if (dados_url) {
 
     /// Preenchendo os campos com os dados do carrinho
     for (const produto of produtos) {
-        const [quantidade, nome, preco] = produto.split(',');
+        for (const produto_no_carrinho of produtos_carrinho) {
+            const [quantidade, nome, preco] =  produto_no_carrinho.split(',');
 
-        if (nome === produto.nome) {
-            produto.quantidade = parseInt(quantidade);
-            return;
+            if (nome === produto.nome) {
+                produto.quantidade = parseInt(quantidade);
+                break;
+            }
         }
     }
 }
@@ -99,7 +101,7 @@ if (dados_url) {
 const carrinho_btn = document.getElementById('carrinho-btn');
 carrinho_btn.addEventListener('click', () => {
     let total = 0;
-    const produtos_carrinho = "";
+    let produtos_carrinho = "";
 
     /// Adicionando os produtos no carRinho
     for (const produto of produtos) {
@@ -114,7 +116,7 @@ carrinho_btn.addEventListener('click', () => {
         return;
     }
 
-    window.location.href = 'carrinho.html?' + produtos_carrinho + 'total=' + total;
+    window.location.href = 'carrinho.html';
 });
 
 
