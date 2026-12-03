@@ -10,14 +10,39 @@ html {
     scroll-behavior: smooth;
     scroll-padding-top: 230px;
 }
+/* Garante que a página ocupe no mínimo 100% da altura da tela */
+html, body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Faz o conteúdo principal crescer e empurrar o footer para o final da janela */
+main {
+    flex: 1;
+}
+
+/* Garante que o footer não tenha margem externa embaixo */
+#footer-placeholder,
+#container-footer {
+    margin-bottom: 0;
+}
 
 /* INÍCIO */
 
-h2 {
+/* Antes estava apenas h2 { ... } */
+body > h2 {
     margin: 145px 0px 48px 0px;
     text-align: center;
 }
 
+/* Antes estava apenas section { ... } */
+main section {
+    display: grid;
+    gap: 40px;
+}
 #lobster {
     font-family: "Lobster", 'Montserrat', Arial, Helvetica, sans-serif;
 }
@@ -229,7 +254,7 @@ article {
 
 /* TABLET (A partir de 768px) */
 @media (min-width: 768px) {
-    h2 {
+    body > h2 {
         font-size: 2rem;
     }
 
@@ -250,7 +275,7 @@ article {
 
 /* COMPUTADOR (A partir de 1024px) */
 @media (min-width: 1024px) {
-    h2 {
+    body > h2 {
         font-size: 2.3rem;
         margin: 150px 0px 48px 0px;
     }
