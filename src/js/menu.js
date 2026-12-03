@@ -92,6 +92,9 @@ if (dados_url) {
             }
         }
     }
+
+    /// Atualizando a quantidade na tela
+    quant_pizza_carnedesol.textContent = pizza_carnedesol.quantidade;
 }
 
 /// =========================
@@ -103,10 +106,10 @@ carrinho_btn.addEventListener('click', () => {
     let total = 0;
     let produtos_carrinho = "";
 
-    /// Adicionando os produtos no carRinho
+    /// Adicionando os produtos no carrinho
     for (const produto of produtos) {
         if (produto.quantidade > 0) {
-            produtos_carrinho += `itens=${produto.quantidade},${produto.nome},${produto.preco}&`;
+            produtos_carrinho += `itens=${produto.quantidade},${produto.nome},${produto.preco}&`; /// Adicionando o produto no carrinho
             total += produto.quantidade * produto.preco;
         }
     }
@@ -116,7 +119,7 @@ carrinho_btn.addEventListener('click', () => {
         return;
     }
 
-    window.location.href = 'carrinho.html';
+    window.location.href = `carrinho.html?${produtos_carrinho}total=${total}`;
 });
 
 

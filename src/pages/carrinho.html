@@ -14,24 +14,23 @@
     <!-- CARRINHO -->
     <main> 
         <section class="container-carrinho">
-            <div class="carrinho-content">
-                <h1> Carrinho </h1>
-                    <div class="cabecalho"> 
-                        <p> Quant. </p>
-                        <p> Produto </p>
-                        <p> Reais </p>
-                    </div>
-                    <div class="dados">
-                        <p> 01 </p>  
-                        <p> Pizza de Calabresa </p>
-                        <p> 30,00 </p>               
-                    </div>
-                    <p id="total-carrinho"> Total: R$ 0,00 </p>
-                        <p> Para editar o seu pedido, volte para a página anterior </p>
-                    <div class="restart-pay">
-                            <p id="restart"> Reiniciar Pedido </p>
-                            <p id="pay"> Pagar </p>
-                    </div>
+            <div id="carrinho-content">
+                <h2> Carrinho </h2> <button id="menu-btn">Voltar ao Menu</button> <!-- Botão temporário -->
+
+                <div class="cabecalho"> 
+                    <p> qtd. </p>
+                    <p> Produto </p>
+                    <p> Reais </p>
+                </div>
+            </div>
+
+            <h4 id="total-carrinho"></h4>
+
+            <p> Para editar o seu pedido, volte para a página anterior </p>
+
+            <div class="restart-pay">
+                    <p id="restart"> Reiniciar Pedido </p>
+                    <p id="pay"> Pagar </p>
             </div>
         </section>
     </main>
