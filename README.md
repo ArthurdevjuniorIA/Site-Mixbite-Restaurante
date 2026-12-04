@@ -24,6 +24,7 @@ Site institucional e cardápio digital do **MixBite**, restaurante fictício da 
 ---
 
 ## 📑 Sumário
+- Link do docs: https://docs.google.com/document/d/1JiE7EdJ3MjvT-Zh_kMcH2rIidLVecpBJtrpUk8z2as8/edit?usp=sharing
 
 - [Sobre o projeto](#-sobre-o-projeto)
 - [Layouts](#-layouts)
