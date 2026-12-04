@@ -53,7 +53,7 @@ h2 {
 
 .cabecalho, .dados {
     display: grid;
-    grid-template-columns: 24px 1fr 37px;
+    grid-template-columns: 36px 1fr 90px;
     width: 100%;
     align-items: center;
     text-align: left;
@@ -75,6 +75,23 @@ h2 {
 
 .dados {
     margin-top: 10px;
+}
+
+.produto-carrinho {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.produto-carrinho img {
+    width: 56px;
+    height: 56px;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+.dados > p:last-child {
+    text-align: right;
 }
 
 h4 {

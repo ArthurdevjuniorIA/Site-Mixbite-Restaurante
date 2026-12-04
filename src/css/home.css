@@ -233,12 +233,12 @@
 }
 /* Estilo base e preparação para o efeito */
 .butao-clicavel {
-    color: black;
+  color: black;
   display: block;
   text-decoration: none;
   position: relative;
   overflow: hidden;
-  border-radius: 8px; /* Ajuste para o mesmo border-radius atual da sua .email-contato */
+  border-radius: 8px; 
   transition: transform 0.15s ease, box-shadow 0.3s ease;
 }
 
