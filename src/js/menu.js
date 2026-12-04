@@ -11,9 +11,6 @@ function adicionar_produto(dicionario, adicionador, removedor, quantidade) {
         dicionario.quantidade += 1;
     };
 
-    const imagem = adicionador.closest('.lanche').querySelector('.img-card');
-    dicionario.imagem = imagem.getAttribute('src');
-
     if (dicionario.quantidade > 0) {
         removedor.style.color = 'var(--vermelho)';
         removedor.style.borderColor = 'var(--vermelho)';
@@ -860,37 +857,21 @@ const produtos = [
 
 const dados_url = new URLSearchParams(window.location.search);
 
-const produtos_carrinho = dados_url.getAll('itens');
+if (dados_url) {
+    const produtos_carrinho = dados_url.getAll('itens');
 
-/// Preenchendo os campos com os dados do carrinho
-for (const produto_no_carrinho of produtos_carrinho) {
-    let item;
+    /// Preenchendo os campos com os dados do carrinho
+    for (const produto of produtos) {
+        for (const produto_no_carrinho of produtos_carrinho) {
+            const [quantidade, nome, preco] = produto_no_carrinho.split(',');
 
-    if (produto_no_carrinho.startsWith('{')) {
-        try {
-            item = JSON.parse(produto_no_carrinho);
-        } catch (erro) {
-            console.error('Não foi possível ler um produto do carrinho:', erro);
-            continue;
+            if (nome === produto.nome && preco === `${produto.preco}`) {
+                produto.quantidade = parseInt(quantidade);
+                break;
+            }
         }
     }
 
-    if (!item) {
-        const [quantidade, nome, preco] = produto_no_carrinho.split(',');
-        item = { quantidade: Number(quantidade), nome, preco: Number(preco) };
-    }
-
-    const produto = produtos.find(produto =>
-        produto.nome === item.nome && produto.preco === Number(item.preco)
-    );
-
-    if (produto && Number.isInteger(Number(item.quantidade)) && Number(item.quantidade) > 0) {
-        produto.quantidade = Math.min(Number(item.quantidade), 9);
-        produto.imagem = item.imagem;
-    }
-}
-
-if (produtos_carrinho.length > 0) {
     /// Atualizando a quantidade na tela
     quant_pizza_carnedesol.textContent = pizza_carnedesol.quantidade;
     quant_pizza_calabresa.textContent = pizza_calabresa.quantidade;
@@ -941,26 +922,22 @@ if (produtos_carrinho.length > 0) {
 /// =========================
 
 const carrinho_btn = document.getElementById('carrinho-btn');
-carrinho_btn.addEventListener('click', (evento) => {
-    evento.preventDefault();
-    const parametros = new URLSearchParams();
+carrinho_btn.addEventListener('click', () => {
+    let total = 0;
+    let produtos_carrinho = "";
 
     /// Adicionando os produtos no carrinho
     for (const produto of produtos) {
         if (produto.quantidade > 0) {
-            parametros.append('itens', JSON.stringify({
-                quantidade: produto.quantidade,
-                nome: produto.nome,
-                preco: produto.preco,
-                imagem: produto.imagem
-            }));
+            produtos_carrinho += `itens=${produto.quantidade},${produto.nome},${produto.preco}&`; /// Adicionando o produto no carrinho
+            total += produto.quantidade * produto.preco;
         }
     }
 
-    if (parametros.getAll('itens').length === 0) {
+    if (produtos_carrinho.length === 0) {
         alert('Seu carrinho está vazio.');
         return;
     }
 
-    window.location.href = `carrinho.html?${parametros}`;
+    window.location.href = `carrinho.html?${produtos_carrinho}total=${total.toFixed(2)}`;
 });
