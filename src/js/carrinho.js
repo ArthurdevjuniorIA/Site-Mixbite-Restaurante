@@ -30,7 +30,9 @@ if (dados_url) {
 
 const restart = document.getElementById('restart');
     restart.addEventListener('click', () => {
-        window.location.href = "menu.html";
+        if (confirm('Deseja reiniciar o pedido? Todos os itens do carrinho serão removidos.')) {
+            window.location.href = "menu.html";
+        }
     });
 
 /// =========================

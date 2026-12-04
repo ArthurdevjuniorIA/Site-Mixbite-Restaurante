@@ -941,3 +941,22 @@ carrinho_btn.addEventListener('click', () => {
 
     window.location.href = `carrinho.html?${produtos_carrinho}total=${total.toFixed(2)}`;
 });
+
+/// =========================
+/// AVISO DE REINÍCIO DO PEDIDO
+/// =========================
+
+/// Toda vez que o cardápio é aberto, avisa que voltar para a página inicial reinicia o pedido
+const aviso_pedido = document.getElementById('aviso-pedido');
+const aviso_fechar = document.getElementById('aviso-fechar');
+
+if (aviso_pedido && typeof aviso_pedido.showModal === 'function') {
+    aviso_pedido.showModal();
+
+    aviso_fechar.addEventListener('click', () => {
+        aviso_pedido.close();
+    });
+} else {
+    /// Navegadores sem suporte a <dialog>
+    alert('Atenção: ao voltar para a página inicial, o seu pedido será resetado.');
+}
