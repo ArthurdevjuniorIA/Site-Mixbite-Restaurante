@@ -21,7 +21,6 @@ document.addEventListener("DOMContentLoaded", () => {
             .then(html => {
                 container.innerHTML = html;
 
-                // Se estiver dentro de src/pages/, ajusta os caminhos relativos para voltar à raiz
                 container.querySelectorAll('img').forEach(img => {
                     const srcAtual = img.getAttribute('src');
                     if (srcAtual) img.setAttribute('src', resolverCaminho(srcAtual));
@@ -35,6 +34,5 @@ document.addEventListener("DOMContentLoaded", () => {
             .catch(erro => console.error(`Erro ao carregar ${caminhoArquivo}:`, erro));
     }
 
-    carregarComponente('src/components/header.html', 'header-placeholder');
     carregarComponente('src/components/footer.html', 'footer-placeholder');
 });

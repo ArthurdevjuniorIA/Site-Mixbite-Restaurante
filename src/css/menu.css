@@ -10,14 +10,39 @@ html {
     scroll-behavior: smooth;
     scroll-padding-top: 230px;
 }
+/* Garante que a página ocupe no mínimo 100% da altura da tela */
+html, body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Faz o conteúdo principal crescer e empurrar o footer para o final da janela */
+main {
+    flex: 1;
+}
+
+/* Garante que o footer não tenha margem externa embaixo */
+#footer-placeholder,
+#container-footer {
+    margin-bottom: 0;
+}
 
 /* INÍCIO */
 
-h2 {
+/* Antes estava apenas h2 { ... } */
+body > h2 {
     margin: 145px 0px 48px 0px;
     text-align: center;
 }
 
+/* Antes estava apenas section { ... } */
+main section {
+    display: grid;
+    gap: 40px;
+}
 #lobster {
     font-family: "Lobster", 'Montserrat', Arial, Helvetica, sans-serif;
 }
@@ -222,4 +247,52 @@ article {
 
 .nav-menu a:active {
     transform: scale(0.9);
+}
+/* =========================================
+   RESPONSIVIDADE (TABLET E COMPUTADOR)
+   ========================================= */
+
+/* TABLET (A partir de 768px) */
+@media (min-width: 768px) {
+    body > h2 {
+        font-size: 2rem;
+    }
+
+    #menu-nav {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(160px, 230px)); /* Limita a largura de cada botão */
+        justify-content: center; /* Centraliza os 3 botões na barra */
+        gap: 10px 14px;
+        padding: 12px 24px;
+    }
+
+    #menu-nav a {
+        justify-content: center;
+        padding: 6px 14px;
+        font-size: 14px;
+    }
+}
+
+/* COMPUTADOR (A partir de 1024px) */
+@media (min-width: 1024px) {
+    body > h2 {
+        font-size: 2.3rem;
+        margin: 150px 0px 48px 0px;
+    }
+
+    #menu-nav {
+        grid-template-columns: repeat(3, minmax(180px, 260px)); /* Largura mais compacta e elegante */
+        gap: 12px 18px;
+        padding: 14px 40px;
+    }
+
+    #menu-nav a {
+        padding: 7px 16px;
+        font-size: 14px;
+    }
+
+    #menu-nav img {
+        height: 17px;
+        margin-right: 6px;
+    }
 }
