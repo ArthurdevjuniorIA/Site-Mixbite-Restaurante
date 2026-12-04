@@ -6,18 +6,18 @@
 
 **Hambúrgueres · Pizzas · Pastéis · Milk-shakes**
 
-Plataforma web institucional e cardápio digital do **MixBite**, restaurante fictício da Zona Norte de Natal/RN, construída com HTML, CSS e JavaScript puros, sem frameworks.
+Site institucional e cardápio digital do **MixBite**, restaurante fictício da Zona Norte de Natal/RN. Projeto **100% front-end**, feito com HTML, CSS e JavaScript puros, sem frameworks e sem backend.
 
 [![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-F2B705?style=for-the-badge)](#-roadmap)
 [![Deploy](https://img.shields.io/badge/Deploy-GitHub%20Pages-063C18?style=for-the-badge&logo=github&logoColor=white)](https://arthurdevjunioria.github.io/MixBite/)
-[![Licença](https://img.shields.io/badge/Licença-GNU-063C18?style=for-the-badge)](./LICENSE)
+[![Licença](https://img.shields.io/badge/Licen%C3%A7a-GPLv3-063C18?style=for-the-badge)](./LICENSE)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Sem frameworks](https://img.shields.io/badge/Zero-Frameworks-063C18?style=flat-square)
 
-[**🌐 Ver o site ao vivo**](https://arthurdevjunioria.github.io/MixBite/) · [**🚀 Rodar localmente**](#-como-executar-localmente) · [**🗺️ Roadmap**](#-roadmap) · [**🤝 Contribuir**](#-como-contribuir)
+[**🌐 Ver o site ao vivo**](https://arthurdevjunioria.github.io/MixBite/) · [**🚀 Rodar localmente**](#-como-executar-localmente) · [**🛒 Como o carrinho funciona**](#-como-o-carrinho-funciona) · [**🗺️ Roadmap**](#-roadmap) · [**🤝 Contribuir**](#-como-contribuir)
 
 </div>
 
@@ -26,10 +26,13 @@ Plataforma web institucional e cardápio digital do **MixBite**, restaurante fic
 ## 📑 Sumário
 
 - [Sobre o projeto](#-sobre-o-projeto)
-- [Demonstração](#-demonstração)
-- [Funcionalidades](#-funcionalidades)
+- [Layouts](#-layouts)
+- [Páginas e funcionalidades](#-páginas-e-funcionalidades)
+- [Como o carrinho funciona](#-como-o-carrinho-funciona)
+- [Limitações conhecidas](#-limitações-conhecidas)
 - [Decisões técnicas](#-decisões-técnicas)
-- [Arquitetura e estrutura de pastas](#-arquitetura-e-estrutura-de-pastas)
+- [Estrutura de pastas](#-estrutura-de-pastas)
+- [Tecnologias utilizadas](#-tecnologias-utilizadas)
 - [Como executar localmente](#-como-executar-localmente)
 - [Solução de problemas](#-solução-de-problemas)
 - [Roadmap](#-roadmap)
@@ -41,53 +44,145 @@ Plataforma web institucional e cardápio digital do **MixBite**, restaurante fic
 
 ## 🎯 Sobre o projeto
 
-O **MixBite** nasceu como um projeto de portfólio que simula a presença digital completa de um estabelecimento gastronômico real. A marca reúne quatro clássicos do fast-food artesanal em um só lugar (**hambúrgueres, pizzas, pastéis e milk-shakes**) e oferece uma experiência rápida, acolhedora e visualmente apetitosa para o público da Zona Norte de Natal.
+O **MixBite** é um projeto de portfólio que simula a presença digital de um restaurante: página institucional, cardápio com 42 itens e uma página de carrinho. A marca reúne hambúrgueres, pizzas, pastéis e milk-shakes, além de bebidas e combos.
 
-Do ponto de vista técnico, o desafio era outro: **construir um site multipágina de verdade, sem depender de nenhum framework**, aplicando na prática:
+O foco técnico é **construir um site multipágina sem depender de frameworks**, exercitando os fundamentos da web:
 
 | Princípio | Como aparece no projeto |
 | :--- | :--- |
-| 🧱 **Componentização** | Header e footer escritos uma única vez e injetados em todas as páginas via `fetch` |
-| 🗂️ **Organização escalável** | Páginas, estilos, scripts e mídia separados por domínio |
-| 🎨 **Identidade consistente** | Variáveis CSS globais, tipografia local e paleta única |
-| ⚡ **Performance percebida** | Pré-carregamento de imagens do carrossel e fonte variável local |
-| ♿ **Semântica** | HTML5 semântico e navegação por âncoras |
+| 🧱 **Componente reutilizável** | O rodapé é escrito uma única vez (`footer.html`) e injetado nas páginas via `fetch` |
+| 🗂️ **Organização por página** | Cada página tem o seu próprio HTML, CSS e JS, mais os arquivos `global.*` compartilhados |
+| 🎨 **Identidade consistente** | Variáveis CSS (`:root`), fonte Montserrat local e paleta verde, amarelo e vermelho |
+| 📱 **Layout responsivo** | Estilos pensados para celular, com ajustes em `min-width: 768px` e `1024px` |
+| 🔗 **Estado via URL** | O carrinho viaja entre as páginas pela *query string*, sem banco de dados |
+
+> ℹ️ **Escopo:** não há backend, banco de dados nem integração real de pagamento. O botão "Pagar" é uma simulação (veja [Como o carrinho funciona](#-como-o-carrinho-funciona)).
 
 ---
 
-## 📸 Demonstração
+## 🖼️ Layouts
 
-> 💡 **Dica para os mantenedores:** adicione as capturas de tela na pasta `docs/screenshots/` e remova os comentários abaixo para exibi-las.
+Protótipos de layout (mobile, tablet e desktop) usados como referência de design. Ficam em [`docs/screenshots/`](./docs/screenshots/).
 
-<!--
 <div align="center">
-  <img src="docs/screenshots/home-desktop.png" alt="Página inicial do MixBite no desktop" width="80%">
+  <img src="docs/screenshots/layout_home.png" alt="Layout da página inicial do MixBite em mobile, tablet e desktop" width="80%">
   <br><br>
-  <img src="docs/screenshots/menu-desktop.png" alt="Página de cardápio do MixBite" width="49%">
-  <img src="docs/screenshots/home-mobile.png" alt="Página inicial do MixBite no celular" width="25%">
+  <img src="docs/screenshots/layout_menu.png" alt="Layout da página de cardápio do MixBite" width="49%">
+  <img src="docs/screenshots/layout_car.png" alt="Layout da página de carrinho do MixBite" width="49%">
 </div>
--->
 
-👉 Enquanto isso, veja tudo funcionando em **[arthurdevjunioria.github.io/MixBite](https://arthurdevjunioria.github.io/MixBite/)**.
+> São imagens de design, não capturas do site rodando. Para ver o resultado final, acesse o [site ao vivo](https://arthurdevjunioria.github.io/MixBite/).
 
 ---
 
-## ✨ Funcionalidades
+## ✨ Páginas e funcionalidades
 
-### Já disponíveis
+### 🏠 Página inicial (`index.html`)
 
-- **🏠 Landing page institucional:** apresentação da marca, destaques do cardápio, localização, avaliações de clientes e canais de contato.
-- **🎠 Carrossel promocional interativo:**
-  - rotação automática a cada **7 segundos**;
-  - transição suave por opacidade;
-  - **pré-carregamento** das imagens para evitar "piscadas";
-  - navegação manual por indicadores.
-- **🧩 Componentes dinâmicos:** `header.html` e `footer.html` reutilizados em todas as páginas, com **resolução inteligente de caminhos relativos** entre a raiz e as subpastas.
-- **📖 Página de cardápio:** catálogo visual categorizado com os produtos da casa.
+- **Apresentação da marca** com logo e texto de boas-vindas.
+- **Carrossel promocional** com 3 banners:
+  - troca automática a cada **7 segundos**;
+  - indicadores clicáveis para navegação manual (o temporizador reinicia ao clicar);
+  - imagens **pré-carregadas** com `new Image()` e transição de opacidade.
+- **Localização:** imagem de mapa com link para o Google Maps, endereço e ponto de referência.
+- **Avaliações:** 6 avaliações de exemplo, escritas direto no HTML. O texto "Há X minutos" é recalculado a cada minuto (veja [Decisões técnicas](#-decisões-técnicas)).
+- **Contato:** telefone e botão de e-mail que abre o Gmail com o destinatário preenchido.
+- **Navegação por âncoras** no cabeçalho fixo, com rolagem suave.
 
-### Em desenvolvimento
+### 📖 Cardápio (`src/pages/menu.html`)
 
-- **🛒 Carrinho de compras:** adição e remoção de itens, subtotal dinâmico e finalização do pedido. Veja o [roadmap](#-roadmap).
+Seis categorias, com menu de navegação fixo (*sticky*) que leva a cada seção:
+
+| Categoria | Itens | Faixa de preço |
+| :--- | :---: | :--- |
+| 🍕 Pizzas (6 salgadas + 6 doces) | 12 | R$ 25,00 a R$ 45,00 |
+| 🍔 Hambúrgueres | 6 | R$ 24,00 a R$ 32,00 |
+| 🥟 Pastéis | 6 | R$ 9,00 a R$ 12,00 |
+| 🥤 Milk-shakes | 6 | R$ 18,00 a R$ 22,00 |
+| 🧃 Bebidas diversas | 6 | R$ 3,50 a R$ 6,00 |
+| 🎁 Combos MixBite | 6 | R$ 19,90 a R$ 49,90 |
+
+Cada item tem botões de **adicionar** e **remover** e um contador de quantidade.
+
+### 🛒 Carrinho (`src/pages/carrinho.html`)
+
+Lista os itens escolhidos (quantidade, produto e valor), mostra o **total do pedido** e oferece as ações **Reiniciar pedido** e **Pagar**.
+
+---
+
+## 🛒 Como o carrinho funciona
+
+Não há `localStorage`, cookies nem servidor no fluxo do carrinho. **Os dados do pedido viajam na URL.**
+
+```text
+ menu.html                          carrinho.html
+┌─────────────────────┐   clique   ┌──────────────────────────────┐
+│ quantidades em JS   │ ─────────► │ lê a query string e monta a  │
+│ (objetos por item)  │  no ícone  │ lista + total na tela        │
+└─────────────────────┘ do carrinho└──────────────────────────────┘
+          ▲                                      │
+          └──────── "ícone de pedido" ◄──────────┘
+             (volta ao menu com os mesmos dados)
+```
+
+### 1. O cardápio guarda cada produto como um objeto
+
+Em `src/js/menu.js`, cada um dos 42 produtos é um objeto com quantidade, nome e preço:
+
+```js
+let pizza_calabresa = {
+    quantidade: 0,
+    nome: 'Calabresa',
+    preco: 45.00
+};
+```
+
+- A quantidade de cada item vai de **0 a 9**. Ao chegar em 9, o botão de adicionar fica cinza.
+- Todos os objetos são reunidos em um array `produtos`, percorrido na hora de montar o pedido.
+
+### 2. Ao clicar no ícone do carrinho, o pedido vira URL
+
+```js
+if (produto.quantidade > 0) {
+    produtos_carrinho += `itens=${produto.quantidade},${produto.nome},${produto.preco}&`;
+    total += produto.quantidade * produto.preco;
+}
+
+window.location.href = `carrinho.html?${produtos_carrinho}total=${total.toFixed(2)}`;
+```
+
+Exemplo de URL gerada para 2 pizzas Calabresa e 1 Pepsi:
+
+```text
+carrinho.html?itens=2,Calabresa,45&itens=1,Pepsi,5.5&total=95.50
+```
+
+Se nenhum item foi selecionado, o site mostra um `alert('Seu carrinho está vazio.')` e não navega.
+
+### 3. O carrinho lê a URL e exibe o pedido
+
+`src/js/carrinho.js` usa `URLSearchParams`, pega todos os parâmetros `itens` (cada um no formato `quantidade,nome,preco`) e o `total`, e monta as linhas da tabela.
+
+### 4. Ações da página do carrinho
+
+| Ação | O que acontece |
+| :--- | :--- |
+| **Ícone de pedido** (cabeçalho) | Volta ao `menu.html` **levando os mesmos parâmetros**, e o cardápio restaura as quantidades (a correspondência é feita por **nome + preço**) |
+| **Reiniciar Pedido** | Vai para `menu.html` **sem parâmetros**, com o cardápio zerado |
+| **Pagar** | Abre um `confirm()`; se confirmado, redireciona para `menu.html` sem parâmetros. **Nenhum pagamento é processado** |
+
+---
+
+## ⚠️ Limitações conhecidas
+
+Por ser um projeto estático e didático, existem limitações assumidas:
+
+- **Sem persistência:** o pedido existe apenas na URL. Fechar a aba ou abrir o cardápio sem parâmetros zera tudo.
+- **Sem validação:** preços e total são lidos da URL como vieram, e quem edita o endereço consegue alterar os valores. Isso é aceitável numa simulação, mas inviável num sistema real (seria necessário um backend).
+- **Montagem de HTML a partir da URL:** `carrinho.js` insere os valores recebidos com `innerHTML`, sem tratamento. É um ponto a corrigir antes de qualquer uso além do didático (veja o [Roadmap](#-roadmap)).
+- **Pagamento simulado:** o botão "Pagar" apenas confirma e redireciona.
+- **Cabeçalho repetido:** o rodapé é um componente compartilhado, mas o cabeçalho ainda está copiado em cada página.
+- **Peso das imagens:** a pasta `assets/` soma cerca de 25 MB e os banners do carrossel têm cerca de 2,3 MB cada.
 
 ---
 
@@ -98,23 +193,25 @@ Do ponto de vista técnico, o desafio era outro: **construir um site multipágin
 
 <br>
 
-O objetivo é dominar os fundamentos: DOM, eventos, assincronicidade, CSS moderno e organização de arquivos. Frameworks são ótimos, mas resolvem problemas que só fazem sentido depois de entendermos o problema original.
+O objetivo é dominar os fundamentos: DOM, eventos, assincronicidade, CSS moderno e organização de arquivos. Frameworks resolvem problemas que só fazem sentido depois de entendermos o problema original.
 
 </details>
 
 <details>
-<summary><b>Como funciona a injeção de header e footer?</b></summary>
+<summary><b>Como funciona a injeção do rodapé?</b></summary>
 
 <br>
 
-O arquivo `src/js/global.js` busca os componentes com a **Fetch API**, insere o HTML retornado na página e **ajusta os caminhos** de links e imagens conforme a profundidade da página atual. Assim, o mesmo `header.html` funciona tanto em `/index.html` quanto em `/src/pages/menu.html`.
+O arquivo `src/js/global.js` detecta se a página está em uma subpasta (`window.location.pathname.includes('/pages/')`), busca `src/components/footer.html` com a **Fetch API** e insere o HTML na `div#footer-placeholder`. Em seguida, **reescreve os caminhos** de `src` das imagens e `href` dos links do componente, para que o mesmo arquivo funcione na raiz e em `src/pages/`.
 
 ```text
-index.html            →  src/components/header.html   (caminho a partir da raiz)
-src/pages/menu.html   →  ../components/header.html     (caminho a partir da subpasta)
+index.html            →  ./src/components/footer.html        (base ./)
+src/pages/menu.html   →  ../../src/components/footer.html    (base ../../)
 ```
 
-**Vantagem:** uma alteração no menu de navegação é feita em um único arquivo e reflete em todo o site.
+Links externos (`https:`) e âncoras (`#`) não são alterados.
+
+**Vantagem:** uma mudança no rodapé (créditos, links) é feita em um único arquivo.
 
 </details>
 
@@ -123,7 +220,16 @@ src/pages/menu.html   →  ../components/header.html     (caminho a partir da su
 
 <br>
 
-As imagens dos banners são carregadas antecipadamente com `new Image()`, de modo que o navegador já as tenha em cache quando a transição de opacidade acontece. O temporizador automático (7s) coexiste com a navegação manual pelos indicadores.
+As três imagens são carregadas antecipadamente com `new Image()`, então já estão em cache quando a troca acontece. Ao mudar de slide, a opacidade vai a 0.65 e volta a 1 após 180 ms, com `transition: opacity 0.25s` no CSS. O script também verifica se o carrossel existe na página antes de rodar.
+
+</details>
+
+<details>
+<summary><b>Como o "Há X minutos" das avaliações é atualizado?</b></summary>
+
+<br>
+
+Cada avaliação traz o tempo inicial em `data-minutos`. Na primeira visita, o `home.js` grava o horário em `localStorage` (chave `mixbite_inicio_visita`) e, a cada 60 segundos, soma os minutos decorridos ao valor inicial, formatando o texto ("Há 2 horas", "Há 1 dia" etc.). Assim o contador continua de onde parou ao recarregar a página. É o único uso de `localStorage` no projeto.
 
 </details>
 
@@ -132,54 +238,53 @@ As imagens dos banners são carregadas antecipadamente com `new Image()`, de mod
 
 <br>
 
-A **Montserrat Variable** fica em `assets/fonts/` e é carregada via `@font-face`. Isso elimina a dependência de CDNs externos, melhora a previsibilidade do carregamento e permite diversos pesos em um único arquivo.
+A **Montserrat Variable** (`.woff2`) fica em `assets/fonts/` e é carregada via `@font-face` em `global.css`, com pesos de 100 a 900 em um único arquivo. Isso elimina a dependência de CDNs externos.
 
 </details>
 
 ---
 
-## 📂 Arquitetura e estrutura de pastas
+## 📂 Estrutura de pastas
 
 ```text
 MixBite/
-├── index.html                  # Página inicial (landing page)
-├── LICENSE                     # Licença GNU
-├── README.md                   # Documentação do projeto
+├── index.html                  # Página inicial
+├── LICENSE                     # GNU GPL v3
+├── README.md
+├── docs/
+│   └── screenshots/            # Layouts de design (home, cardápio, carrinho)
 ├── assets/
-│   ├── fonts/                  # Tipografia local (Montserrat Variable)
+│   ├── fonts/                  # Montserrat Variable (.woff2)
 │   └── imgs/
-│       ├── brand/              # Identidade visual (logos)
-│       ├── home/               # Banners do carrossel, mapa e avatares
+│       ├── brand/              # Logo e favicon
+│       ├── home/               # Banners do carrossel, mapa e avatares das avaliações
 │       ├── icons/              # Ícones SVG da interface e redes sociais
-│       └── menu/               # Fotografias dos produtos do cardápio
+│       └── menu/               # Fotos dos produtos do cardápio
 └── src/
     ├── components/
-    │   ├── header.html         # Cabeçalho fixo reutilizável
-    │   └── footer.html         # Rodapé reutilizável com créditos
+    │   └── footer.html         # Rodapé reutilizável (injetado via fetch)
     ├── css/
-    │   ├── global.css          # Reset, variáveis CSS, fontes, header e footer
-    │   ├── home.css            # Estilos da página inicial
-    │   ├── menu.css            # Estilos do cardápio
-    │   └── carrinho.css        # Estilos da página de carrinho
+    │   ├── global.css          # Fonte, variáveis, reset, cabeçalho e rodapé
+    │   ├── home.css            # Página inicial
+    │   ├── menu.css            # Cardápio
+    │   └── carrinho.css        # Carrinho
     ├── js/
-    │   ├── global.js           # Injeção de componentes e ajuste de rotas
-    │   ├── home.js             # Lógica do carrossel automático/manual
-    │   ├── menu.js             # Interações do cardápio
-    │   └── carrinho.js         # Lógica do carrinho (em implementação)
+    │   ├── global.js           # Injeção do rodapé e ajuste de caminhos
+    │   ├── home.js             # Carrossel e contador das avaliações
+    │   ├── menu.js             # Produtos, quantidades e envio ao carrinho
+    │   └── carrinho.js         # Leitura da URL e exibição do pedido
     └── pages/
-        ├── menu.html           # Página completa do cardápio
-        └── carrinho.html       # Página do carrinho de pedidos
+        ├── menu.html           # Cardápio
+        └── carrinho.html       # Carrinho
 ```
 
 ### Convenção de arquivos
-
-Cada página segue o mesmo padrão: **um HTML, um CSS e um JS próprios**, somados aos arquivos `global.*` compartilhados.
 
 | Camada | Compartilhado | Específico da página |
 | :--- | :--- | :--- |
 | 🎨 CSS | `global.css` | `home.css` · `menu.css` · `carrinho.css` |
 | ⚙️ JS | `global.js` | `home.js` · `menu.js` · `carrinho.js` |
-| 🧩 HTML | `header.html` · `footer.html` | `index.html` · `menu.html` · `carrinho.html` |
+| 🧩 HTML | `footer.html` | `index.html` · `menu.html` · `carrinho.html` |
 
 ---
 
@@ -187,16 +292,18 @@ Cada página segue o mesmo padrão: **um HTML, um CSS e um JS próprios**, somad
 
 | Tecnologia | Uso no projeto |
 | :--- | :--- |
-| **HTML5 semântico** | Estrutura acessível e navegação por âncoras |
-| **CSS3 modular** | Custom Properties (`:root`), Flexbox, transições e `@font-face` com tipografia variável |
-| **JavaScript ES6+** | Manipulação do DOM, pré-carregamento de assets (`new Image()`) e **Fetch API** para componentes |
+| **HTML5** | Estrutura das páginas e navegação por âncoras |
+| **CSS3** | Variáveis (`:root`), Flexbox, Grid, `position: sticky`/`fixed`, transições, *media queries* e `@font-face` com fonte variável |
+| **JavaScript (ES6+)** | Manipulação do DOM, `fetch`, `URLSearchParams`, temporizadores e `localStorage` |
 | **GitHub Pages** | Hospedagem estática gratuita |
+
+Não há *build*, gerenciador de pacotes nem dependências para instalar.
 
 ---
 
 ## 🚀 Como executar localmente
 
-> ⚠️ O projeto usa a **Fetch API** para carregar `header.html` e `footer.html`. Abrir o `index.html` direto pelo navegador (`file://`) é bloqueado por política **CORS**. Use sempre um servidor local.
+> ⚠️ O rodapé é carregado com **Fetch API**. Abrir `index.html` direto pelo navegador (`file://`) é bloqueado por política **CORS**, e o rodapé não aparece. Use sempre um servidor local.
 
 ### Pré-requisitos
 
@@ -208,9 +315,7 @@ Cada página segue o mesmo padrão: **um HTML, um CSS e um JS próprios**, somad
 
 ```bash
 git clone https://github.com/ArthurdevjuniorIA/MixBite.git
-```
-```bash
-cd Site-Mixbite-Restaurante
+cd MixBite
 ```
 
 ### 2. Inicie um servidor local (escolha uma opção)
@@ -241,25 +346,35 @@ npx serve .
 
 | Sintoma | Causa provável | Como resolver |
 | :--- | :--- | :--- |
-| Header e footer não aparecem | Página aberta via `file://` | Rode por um servidor local (veja acima) |
+| Rodapé não aparece | Página aberta via `file://` | Rode por um servidor local (veja acima) |
 | Erro de CORS no console | Mesmo motivo | Idem |
-| Imagens ou CSS quebrados em subpáginas | Caminho relativo incorreto | Confira a profundidade da página e o ajuste de rotas em `global.js` |
+| Imagens do rodapé quebradas em subpáginas | Ajuste de caminhos não executado | Confira o console e o `global.js` |
+| Carrinho aparece vazio | Página aberta sem parâmetros na URL | Monte o pedido no cardápio e use o ícone do carrinho |
+| Aviso "Seu carrinho está vazio" | Nenhum item com quantidade maior que 0 | Adicione ao menos um item antes de abrir o carrinho |
 
 ---
 
 ## 🗺️ Roadmap
 
-- [x] Landing page institucional
+**Concluído**
+
+- [x] Página inicial com apresentação, localização, avaliações e contato
 - [x] Carrossel promocional com troca automática e manual
-- [x] Componentização de header e footer via `fetch`
-- [x] Página de cardápio
-- [ ] **Carrinho de compras**
-  - [ ] Adicionar e remover itens
-  - [ ] Alterar quantidades
-  - [ ] Calcular subtotal e total dinamicamente
-  - [ ] Finalizar pedido (por exemplo, mensagem pronta para WhatsApp)
-- [ ] Persistência do carrinho com `localStorage`
-- [ ] Filtro e busca por categoria no cardápio
+- [x] Rodapé componentizado via `fetch`
+- [x] Cardápio com 6 categorias e 42 itens
+- [x] Seleção de itens com contador (0 a 9 por produto)
+- [x] Carrinho com lista de itens e total, via URL
+- [x] Reiniciar pedido e voltar ao cardápio mantendo as quantidades
+
+**Próximos passos (ideias)**
+
+- [ ] Tratar os dados lidos da URL em `carrinho.js` (evitar `innerHTML` com valores externos)
+- [ ] Componentizar também o cabeçalho
+- [ ] Persistir o carrinho com `localStorage`
+- [ ] Permitir alterar quantidades na própria página do carrinho
+- [ ] Finalizar pedido de forma real (por exemplo, mensagem pronta para WhatsApp)
+- [ ] Filtro e busca no cardápio
+- [ ] Otimizar imagens (compressão e formatos modernos)
 - [ ] Melhorias de acessibilidade (foco visível, `aria-*`, contraste)
 - [ ] Auditoria de desempenho com Lighthouse
 
@@ -276,7 +391,7 @@ Contribuições são bem-vindas!
    ```
 3. Faça commits claros, seguindo o padrão [Conventional Commits](https://www.conventionalcommits.org/pt-br/):
    ```bash
-   git commit -m "feat: adiciona contador de quantidade no carrinho"
+   git commit -m "feat: adiciona alteração de quantidade no carrinho"
    ```
 4. Envie para o seu fork:
    ```bash
@@ -287,7 +402,9 @@ Contribuições são bem-vindas!
 ### Boas práticas do projeto
 
 - Mantenha **um CSS e um JS por página** e coloque o que é comum em `global.*`.
-- Use as **variáveis CSS** de `:root` em vez de valores soltos de cor ou espaçamento.
+- Use as **variáveis CSS** de `:root` em vez de valores soltos de cor.
+- Ao alterar a navegação do cabeçalho, atualize `index.html`, `menu.html` e `carrinho.html`, pois ele ainda é repetido em cada página.
+- Ao adicionar um produto, crie o card em `menu.html` **e** o objeto correspondente em `menu.js` (inclusive no array `produtos` e na restauração das quantidades).
 - Não adicione bibliotecas ou frameworks. A proposta é código puro.
 - Comprima as imagens antes de adicioná-las em `assets/imgs/`.
 
@@ -311,7 +428,7 @@ Projeto idealizado e desenvolvido em equipe por:
 
 ## 📄 Licença
 
-Este projeto está sob a licença **GNU General Public License (GPL)**. Consulte o arquivo [LICENSE](./LICENSE) para mais detalhes sobre permissões de uso, modificação e distribuição.
+Este projeto está sob a licença **GNU General Public License v3.0 (GPL-3.0)**. Consulte o arquivo [LICENSE](./LICENSE) para mais detalhes sobre permissões de uso, modificação e distribuição.
 
 ---
 
