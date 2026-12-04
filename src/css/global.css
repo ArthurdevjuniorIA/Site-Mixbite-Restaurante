@@ -68,6 +68,12 @@ p {
     height: 97px;
 }
 
+.container-header button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
 .logo img {
     height: 38px;
     width: auto;
