@@ -296,3 +296,57 @@ article {
         margin-right: 6px;
     }
 }
+
+/* AVISO DE REINÍCIO DO PEDIDO */
+
+#aviso-pedido[open] {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: auto;
+    width: min(90%, 360px);
+    padding: 24px;
+    border: none;
+    border-top: 6px solid var(--vermelho);
+    border-radius: 12px;
+    background-color: white;
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+#aviso-pedido::backdrop {
+    background-color: rgba(0, 0, 0, 0.55);
+}
+
+#aviso-pedido h3 {
+    color: var(--verde);
+}
+
+#aviso-pedido p {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+#aviso-fechar {
+    align-self: center;
+    margin-top: 4px;
+    padding: 8px 28px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--vermelho);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+#aviso-fechar:hover {
+    transform: translateY(-1px);
+}
+
+#aviso-fechar:active {
+    transform: scale(0.94);
+}
