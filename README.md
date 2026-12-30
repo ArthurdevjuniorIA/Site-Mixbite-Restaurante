@@ -465,12 +465,6 @@ Contribuições são bem-vindas!
 
 ---
 
-## 🙋 Minha participação (Arthur Kauã)
-
-Pelo histórico de commits, atuei na página inicial, no cardápio, no carrinho, no rodapé e na documentação.
-
----
-
 ## 👨‍💻 Desenvolvedores
 
 Projeto idealizado e desenvolvido em equipe por:
