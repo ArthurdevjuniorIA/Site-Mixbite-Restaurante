@@ -6,10 +6,14 @@
 
 **Hambúrgueres · Pizzas · Pastéis · Milk-shakes**
 
-Site institucional e cardápio digital do **MixBite**, restaurante fictício da Zona Norte de Natal/RN. Projeto **100% front-end**, feito com HTML, CSS e JavaScript puros, sem frameworks e sem backend.
+Site institucional e cardápio digital do **MixBite**, restaurante fictício da Zona Norte de Natal/RN. Projeto **por enquanto exclusivamente front-end**, feito com HTML, CSS e JavaScript puros, sem frameworks. O back-end está entre as [próximas evoluções](#-roadmap).
+
+## [🚀 Acesse o site publicado no GitHub Pages](https://arthurdevjunioria.github.io/Site-Mixbite-Restaurante/)
+
+<img src="docs/screenshots/site_home.png" alt="Página inicial do MixBite" width="90%">
 
 [![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-F2B705?style=for-the-badge)](#-roadmap)
-[![Deploy](https://img.shields.io/badge/Deploy-GitHub%20Pages-063C18?style=for-the-badge&logo=github&logoColor=white)](https://arthurdevjunioria.github.io/MixBite/)
+[![Deploy](https://img.shields.io/badge/Deploy-GitHub%20Pages-063C18?style=for-the-badge&logo=github&logoColor=white)](https://arthurdevjunioria.github.io/Site-Mixbite-Restaurante/)
 [![Licença](https://img.shields.io/badge/Licen%C3%A7a-GPLv3-063C18?style=for-the-badge)](./LICENSE)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -17,14 +21,53 @@ Site institucional e cardápio digital do **MixBite**, restaurante fictício da 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Sem frameworks](https://img.shields.io/badge/Zero-Frameworks-063C18?style=flat-square)
 
-[**🌐 Ver o site ao vivo**](https://arthurdevjunioria.github.io/MixBite/) · [**🚀 Rodar localmente**](#-como-executar-localmente) · [**🛒 Como o carrinho funciona**](#-como-o-carrinho-funciona) · [**🗺️ Roadmap**](#-roadmap) · [**🤝 Contribuir**](#-como-contribuir)
+[**🌐 Ver o site ao vivo**](https://arthurdevjunioria.github.io/Site-Mixbite-Restaurante/) · [**🚀 Rodar localmente**](#-como-executar-localmente) · [**🛒 Como o carrinho funciona**](#-como-o-carrinho-funciona) · [**🗺️ Roadmap**](#-roadmap) · [**🤝 Contribuir**](#-como-contribuir)
+
+</div>
+
+---
+
+## 👔 Para recrutadores
+
+| O que avaliar | Onde ver no projeto |
+| :--- | :--- |
+| **Lógica em JavaScript** | Carrinho com 42 produtos, quantidades, total e restauração do pedido: [`menu.js`](src/js/menu.js) e [`carrinho.js`](src/js/carrinho.js) |
+| **Manipulação do DOM e assincronismo** | Rodapé carregado com `fetch`: [`global.js`](src/js/global.js) |
+| **Interatividade** | Carrossel e tempo das avaliações: [`home.js`](src/js/home.js) |
+| **Layout responsivo** | Estilos para celular, tablet e desktop: [`src/css/`](src/css/) |
+| **Trabalho em equipe** | Três desenvolvedores, com histórico de commits, branches e Pull Requests |
+| **Visão crítica** | [Limitações conhecidas](#-limitações-conhecidas) e [roadmap](#-roadmap) documentados |
+
+### ⏱️ Teste em 1 minuto
+
+1. Abra o [site](https://arthurdevjunioria.github.io/Site-Mixbite-Restaurante/) e clique nos indicadores do carrossel.
+2. Entre no cardápio pelo ícone de pedido, no cabeçalho.
+3. Adicione dois ou três itens e clique no ícone do carrinho.
+4. Confira o total, volte ao cardápio e veja que as quantidades continuam lá.
+
+---
+
+## 📸 O site em funcionamento
+
+<div align="center">
+
+**Cardápio interativo**
+
+<img src="docs/screenshots/site_menu.png" alt="Cardápio com categorias e botões de adicionar ao carrinho" width="90%">
+
+**Carrinho com total calculado**
+
+<img src="docs/screenshots/site_carrinho.png" alt="Carrinho com itens e valor total" width="90%">
+
+**Versão para celular**
+
+<img src="docs/screenshots/site_mobile.png" alt="Página inicial no celular" width="30%">
 
 </div>
 
 ---
 
 ## 📑 Sumário
-- Link do docs: https://docs.google.com/document/d/1JiE7EdJ3MjvT-Zh_kMcH2rIidLVecpBJtrpUk8z2as8/edit?usp=sharing
 
 - [Sobre o projeto](#-sobre-o-projeto)
 - [Layouts](#-layouts)
@@ -39,6 +82,7 @@ Site institucional e cardápio digital do **MixBite**, restaurante fictício da 
 - [Roadmap](#-roadmap)
 - [Como contribuir](#-como-contribuir)
 - [Desenvolvedores](#-desenvolvedores)
+- [Documentação do projeto](https://docs.google.com/document/d/1JiE7EdJ3MjvT-Zh_kMcH2rIidLVecpBJtrpUk8z2as8/edit?usp=sharing)
 - [Licença](#-licença)
 
 ---
@@ -72,7 +116,7 @@ Protótipos de layout (mobile, tablet e desktop) usados como referência de desi
   <img src="docs/screenshots/layout_car.png" alt="Layout da página de carrinho do MixBite" width="49%">
 </div>
 
-> São imagens de design, não capturas do site rodando. Para ver o resultado final, acesse o [site ao vivo](https://arthurdevjunioria.github.io/MixBite/).
+> São imagens de design, não capturas do site rodando. Para ver o resultado final, acesse o [site ao vivo](https://arthurdevjunioria.github.io/Site-Mixbite-Restaurante/).
 
 ---
 
@@ -105,6 +149,8 @@ Seis categorias, com menu de navegação fixo (*sticky*) que leva a cada seção
 
 Cada item tem botões de **adicionar** e **remover** e um contador de quantidade.
 
+Ao abrir o cardápio, uma janela avisa que voltar à página inicial reinicia o pedido.
+
 ### 🛒 Carrinho (`src/pages/carrinho.html`)
 
 Lista os itens escolhidos (quantidade, produto e valor), mostra o **total do pedido** e oferece as ações **Reiniciar pedido** e **Pagar**.
@@ -115,15 +161,12 @@ Lista os itens escolhidos (quantidade, produto e valor), mostra o **total do ped
 
 Não há `localStorage`, cookies nem servidor no fluxo do carrinho. **Os dados do pedido viajam na URL.**
 
-```text
- menu.html                          carrinho.html
-┌─────────────────────┐   clique   ┌──────────────────────────────┐
-│ quantidades em JS   │ ─────────► │ lê a query string e monta a  │
-│ (objetos por item)  │  no ícone  │ lista + total na tela        │
-└─────────────────────┘ do carrinho└──────────────────────────────┘
-          ▲                                      │
-          └──────── "ícone de pedido" ◄──────────┘
-             (volta ao menu com os mesmos dados)
+```mermaid
+flowchart LR
+    A[Cardápio<br/>quantidades em JavaScript] -->|ícone do carrinho| B[URL<br/>itens e total]
+    B --> C[Carrinho<br/>lista e total na tela]
+    C -->|voltar ao cardápio| A
+    C -->|reiniciar ou pagar| D[Cardápio zerado]
 ```
 
 ### 1. O cardápio guarda cada produto como um objeto
@@ -181,6 +224,7 @@ Por ser um projeto estático e didático, existem limitações assumidas:
 - **Sem persistência:** o pedido existe apenas na URL. Fechar a aba ou abrir o cardápio sem parâmetros zera tudo.
 - **Sem validação:** preços e total são lidos da URL como vieram, e quem edita o endereço consegue alterar os valores. Isso é aceitável numa simulação, mas inviável num sistema real (seria necessário um backend).
 - **Montagem de HTML a partir da URL:** `carrinho.js` insere os valores recebidos com `innerHTML`, sem tratamento. É um ponto a corrigir antes de qualquer uso além do didático (veja o [Roadmap](#-roadmap)).
+- **Preço unitário no carrinho:** cada linha mostra o valor de uma unidade, enquanto o total considera as quantidades.
 - **Pagamento simulado:** o botão "Pagar" apenas confirma e redireciona.
 - **Cabeçalho repetido:** o rodapé é um componente compartilhado, mas o cabeçalho ainda está copiado em cada página.
 - **Peso das imagens:** a pasta `assets/` soma cerca de 25 MB e os banners do carrossel têm cerca de 2,3 MB cada.
@@ -248,7 +292,7 @@ A **Montserrat Variable** (`.woff2`) fica em `assets/fonts/` e é carregada via 
 ## 📂 Estrutura de pastas
 
 ```text
-MixBite/
+Site-Mixbite-Restaurante/
 ├── index.html                  # Página inicial
 ├── LICENSE                     # GNU GPL v3
 ├── README.md
@@ -315,8 +359,8 @@ Não há *build*, gerenciador de pacotes nem dependências para instalar.
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/ArthurdevjuniorIA/MixBite.git
-cd MixBite
+git clone https://github.com/ArthurdevjuniorIA/Site-Mixbite-Restaurante.git
+cd Site-Mixbite-Restaurante
 ```
 
 ### 2. Inicie um servidor local (escolha uma opção)
@@ -367,12 +411,22 @@ npx serve .
 - [x] Carrinho com lista de itens e total, via URL
 - [x] Reiniciar pedido e voltar ao cardápio mantendo as quantidades
 
-**Próximos passos (ideias)**
+**Evolução planejada: de front-end para full stack**
+
+| Etapa | Objetivo | Status |
+| :--- | :--- | :---: |
+| 1. Front-end | Site publicado com cardápio e carrinho interativos | ✅ Concluído |
+| 2. API | Back-end que fornece os produtos e calcula o total no servidor | 🔜 Planejado |
+| 3. Banco de dados | Persistência de produtos e pedidos | 🔜 Planejado |
+| 4. Pedidos | Autenticação, histórico e painel do restaurante | 💭 Ideia |
+
+**Melhorias no front-end**
 
 - [ ] Tratar os dados lidos da URL em `carrinho.js` (evitar `innerHTML` com valores externos)
 - [ ] Componentizar também o cabeçalho
 - [ ] Persistir o carrinho com `localStorage`
 - [ ] Permitir alterar quantidades na própria página do carrinho
+- [ ] Mostrar o subtotal de cada item no carrinho
 - [ ] Finalizar pedido de forma real (por exemplo, mensagem pronta para WhatsApp)
 - [ ] Filtro e busca no cardápio
 - [ ] Otimizar imagens (compressão e formatos modernos)
@@ -421,7 +475,7 @@ Projeto idealizado e desenvolvido em equipe por:
 | :---: | :---: |
 | **Arthur Kauã** | [@ArthurdevjuniorIA](https://github.com/ArthurdevjuniorIA) |
 | **Andrew Rafael** | [@andrewqdev](https://github.com/andrewqdev) |
-| **Marcus Paulo** | [@marcuspdev](https://github.com/marcuspdev) |
+| **Marcus Paulo** | [@marcuspdev](https://github.com/Marcuspdev) |
 
 </div>
 
